@@ -1,0 +1,40 @@
+# Meeting Fetch Configuration
+#
+# This template is for reference only. The actual meeting-config uses markdown
+# format at <meetings_base_path>/meeting-config.md.
+#
+# See the examples/ folder for a full markdown config.
+
+# Gmail source
+gmail:
+  query: "from:gemini-notes@google.com"
+  subject_format: 'Notes: "{Meeting Name}" {Mon DD, YYYY}'
+
+# Base path for meeting transcripts
+base_path: "~/meetings"
+inbox_folder: "_inbox"
+
+# Auto-route rules: meeting name patterns → folder + filename
+# Format in the real config is a markdown table per category:
+#
+# | Pattern | Folder | Filename |
+# |---------|--------|----------|
+# | `1:1 with Alice` | `1-1s/alice/` | `YYYY_MM_DD.md` |
+#
+# Patterns are case-insensitive, support `OR` for alternatives,
+# `.*` for regex wildcards. First match wins.
+
+routing_rules: []
+  # Populated interactively or from example config
+
+# Enhancement rules applied to transcripts
+enhancements:
+  name_corrections: {}
+    # "Correct Name": ["gemini writes this", "or this"]
+  term_corrections: {}
+    # "Correct Term": ["abbreviation", "variant"]
+
+# Ignore list: meetings matching these patterns are skipped silently
+ignore_list: []
+  # - "Social Hour"
+  # - "Coffee Chat"

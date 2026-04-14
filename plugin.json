@@ -1,0 +1,5 @@
+{
+  "name": "meeting-fetcher",
+  "version": "1.0.0",
+  "description": "Fetch, enhance, and organize Google Meet transcripts from Gemini notes. Self-improving name corrections with multi-cultural resolution (surnames, diminutives), shared-room speaker disambiguation, and structured action item extraction. Run /setup to get started."
+}

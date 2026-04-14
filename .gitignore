@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.js
+*.d.ts
+*.js.map
+!plugin.json
+!.claude-plugin/plugin.json
+!lib/package.json
+!lib/tsconfig.json
+
+# Config with personal data
+meeting-config.md
+
+# Extraction output
+extractions/
+
+# OS files
+.DS_Store
+Thumbs.db
